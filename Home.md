@@ -8,7 +8,7 @@ Welcome to the Zendure-SF2400Pro wiki!
 - integrierter Akku: Ja 2,4kwh
 - Akkutyp : AB3000L
 - Zusatzakkus: 5 
-- AC Ausgang 800 W (Standard) / 2400W (*!)
+- AC Ausgang 800 W (Standard) / 2400W (*1)
 - Anzahl PV-Eingänge: 4 MPPT
 - Maximale PV-Eingangsleistung DC 3000W
 - Offgrid: ja mit 2400W Dauerlast, notstromfähig (*2)
