@@ -7,6 +7,7 @@ Welcome to the Zendure-SF2400Pro wiki!
 - Erscheinungsjahr: 2026
 - integrierter Akku: Ja 2,4kwh
 - Akkutyp : [AB3000L](https://www.zendure.de/products/zendure-batterie-ab3000l)
+  - die 100er und 2000er Serie ist funktional kompatibel, wird von Zendure aber nicht empfohlen
 - Zusatzakkus: 5 
 - AC Ausgang 800 W (Standard) / 2400W (*1)
 - Anzahl PV-Eingänge: 4 MPPT
