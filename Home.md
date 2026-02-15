@@ -3,7 +3,7 @@ Welcome to the Zendure-SF2400Pro wiki!
 <img width="671" height="453" alt="image" src="https://github.com/user-attachments/assets/57e54492-c587-460f-8221-adca44a2812f" />
 
 
-- [SF2400Pro](https://www.zendure.de/products/zendure-solarflow-2400-pro)
+[SF2400Pro](https://www.zendure.de/products/zendure-solarflow-2400-pro)
 - Erscheinungsjahr: 2026
 - integrierter Akku: Ja 2,4kwh
 - Akkutyp : AB3000L
