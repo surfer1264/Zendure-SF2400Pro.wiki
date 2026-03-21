@@ -12,8 +12,8 @@ Das Vorgehen sollte für alle drei Geräte funktionieren. Dargestellt wird es hi
 ## Debuglog
 
 ```
-'Hub 1200', 'snNumber': 'PO1HLGTLJB04641', 'online': True, 'lcnSupport': 1, 'ip': '192.168.178.95'}
-2026-03-20 22:01:03.242 INFO (MainThread) [custom_components.zendure_ha.manager] Adding device: y8V8wkvF SolarFlow 2400 Pro => {'protocol': '', 'server': '', 'username': '', 'password': '', 'port': 0, 'enable': False, 'deviceName': 'Herwegh2400Pro', 'productKey': '2Qe7C9', 'deviceKey': 'y8V8wkvF', 'productModel': 'SolarFlow 2400 Pro', 'snNumber': 'EEB4AEP1P031980', 'online': True, 'lcnSupport': 2, 'ip': '192.168.178.143'}
+'Hub 1200', 'snNumber': 'POXXXXX641', 'online': True, 'lcnSupport': 1, 'ip': '192.168.178.95'}
+2026-03-20 22:01:03.242 INFO (MainThread) [custom_components.zendure_ha.manager] Adding device: yyyyyyyyy SolarFlow 2400 Pro => {'protocol': '', 'server': '', 'username': '', 'password': '', 'port': 0, 'enable': False, 'deviceName': 'Herwegh2400Pro', 'productKey': 'cccccc', 'deviceKey': 'yyyyyyyyy', 'productModel': 'SolarFlow 2400 Pro', 'snNumber': 'EEEEEEEEEEEEE', 'online': True, 'lcnSupport': 2, 'ip': '192.168.178.143'}
 2026-03-20 22:01:03.243 INFO (MainThread) [custom_components.zendure_ha.manager] Device SolarFlow 2400 Pro is not supported!
 2026-03-20 22:01:03.244 INFO (MainThread) [custom_components.zendure_ha.manager] Loaded 1 devices
 ```
