@@ -24,7 +24,7 @@ Wenn man Z-HA im Debugmodus startet (vor dem Hack), dann findet man, dass
 
 Es fehlen die Informationen zur Geräteintialisierung
 
-## device/solarflow2400pro.py
+## devices/solarflow2400pro.py
 
 - unter `zendure_ha/devices`
 - die Datei `solarflow2400pro.py` anlegen
