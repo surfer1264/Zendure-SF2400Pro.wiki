@@ -21,3 +21,11 @@ Wenn man Z-HA im Debugmodus startet (vor dem Hack), dann findet man, dass
 2026-03-20 22:01:03.243 INFO (MainThread) [custom_components.zendure_ha.manager] Device SolarFlow 2400 Pro is not supported!
 2026-03-20 22:01:03.244 INFO (MainThread) [custom_components.zendure_ha.manager] Loaded 1 devices
 ```
+
+Es fehlen die Informationen zur Geräteintialisierung
+
+## device/solarflow2400pro.py
+
+- unter `zendure_ha/devices`
+- die Datei `solarflow2400pro.py` anlegen
+- mit folgendem Code: [solarflow2400pro.py](https://github.com/surfer1264/Zendure-SF2400Pro/blob/main/ZHA125_Hack/solarflow2400pro.py)
