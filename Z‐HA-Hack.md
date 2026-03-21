@@ -11,6 +11,10 @@ Das Vorgehen sollte für alle drei Geräte funktionieren. Dargestellt wird es hi
 
 ## Debuglog
 
+Wenn man Z-HA im Debugmodus startet (vor dem Hack), dann findet man, dass
+- Z-HA alle Geräte im Account findet 
+- das Gerät aber nicht anlegen kann: "Device SolarFlow 2400 Pro is not supported!"
+
 ```
 'Hub 1200', 'snNumber': 'POXXXXX641', 'online': True, 'lcnSupport': 1, 'ip': '192.168.178.95'}
 2026-03-20 22:01:03.242 INFO (MainThread) [custom_components.zendure_ha.manager] Adding device: yyyyyyyyy SolarFlow 2400 Pro => {'protocol': '', 'server': '', 'username': '', 'password': '', 'port': 0, 'enable': False, 'deviceName': 'Herwegh2400Pro', 'productKey': 'cccccc', 'deviceKey': 'yyyyyyyyy', 'productModel': 'SolarFlow 2400 Pro', 'snNumber': 'EEEEEEEEEEEEE', 'online': True, 'lcnSupport': 2, 'ip': '192.168.178.143'}
