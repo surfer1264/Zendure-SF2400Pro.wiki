@@ -1,6 +1,6 @@
 ## Z-HA Hack: Warum? 
 
-Ich setze **Z-HA 1.2.5 als Grundlage** für meine Regelengine ein
+Ich setze [**Z-HA 1.2.5 als Grundlage**](https://github.com/Zendure/Zendure-HA/releases/tag/1.2.5) für meine Regelengine ein
 
 Die neuen SF2400AC+, SF1600AC+, SF2400Pro sind erst ab Z-HA 1.2.6 integriert. Dies sind alles Pre-Releases
 Ontop migriert Z-HA alle Entitäten. Ein Zurück gibts nicht mehr ohne Verlust von Historie.
