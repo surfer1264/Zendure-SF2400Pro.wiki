@@ -85,6 +85,10 @@ class Api:
 
 ## device.py 
 
+- unter `zendure_ha` im Abschnitt `class ZendureBattery(EntityDevice):`
+- die Datei `device.py` anpassen
+- mit folgenden Anpassungen:
+
 ```
             case "J":
                 model = "AB3000L"
