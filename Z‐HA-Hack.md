@@ -83,6 +83,15 @@ class Api:
         "solarflow 2400 pro": SolarFlow2400Pro,
 ```
 
+## device.py 
+
+```
+            case "J":
+                model = "AB3000L"
+                self.kWh = 2.4
+```
+
+
 ## Restart HA
 
 ## Use on your own risk
