@@ -17,14 +17,20 @@ Bei Setups mit mehreren SolarFlow-Einheiten ist eine lokale Koordination möglic
 Aktivieren Sie die Option "Multi-to-One Local Communication".
 Sobald dies aktiviert ist, können Ihre drei Einheiten lokal koordinieren, selbst wenn die Internetverbindung getrennt ist.
 
-### Wichtige Hinweise zum Lokalmodus
+## Wichtige Hinweise zum Lokalmodus
 Auch wenn die lokale Kommunikation funktioniert, gibt es einige Eigenschaften, die Sie beachten sollten:
 
-Statusanzeige in der App: Im reinen Lokalmodus (Internet getrennt) zeigt die App keine Echtzeit-Statusupdates an, da keine Daten mit der Cloud synchronisiert werden. Dies ist normal und beeinträchtigt nicht die Funktionsfähigkeit des Systems.
+### Statusanzeige in der App: 
+Im reinen Lokalmodus (Internet getrennt) zeigt die App keine Echtzeit-Statusupdates an, da keine Daten mit der Cloud synchronisiert werden. Dies ist normal und beeinträchtigt nicht die Funktionsfähigkeit des Systems.
+
 Voraussetzungen: Zendure-Speichergeräte (wie der SF2400AC) und der Smart-CT-Messwandler müssen mit demselben lokalen Netzwerk und Router verbunden sein. Der Router und das lokale Netzwerk müssen einwandfrei funktionieren.
-Erweiterte Funktionen: Strategien, die auf Cloud-Intelligenz angewiesen sind (wie die Optimierung dynamischer Stromtarife), sind offline nicht verfügbar. Die grundlegende Lastfolge- und Eigenverbrauchsoptimierung funktioniert jedoch weiterhin.
+
+### Erweiterte Funktionen: 
+Strategien, die auf Cloud-Intelligenz angewiesen sind (wie die Optimierung dynamischer Stromtarife), sind offline nicht verfügbar. Die grundlegende Lastfolge- und Eigenverbrauchsoptimierung funktioniert jedoch weiterhin.
+
 Überprüfung: Sie können bestätigen, dass das System auf lokale Befehle reagiert, indem Sie Ihren Netzanschlusszähler (installiert von Ihrem Stromanbieter) direkt beobachten – die Geräte balancieren die Leistung weiterhin gemäß Ihren Einstellungen aus.
-Basiert die App auf der Cloud?
+
+### Basiert die App auf der Cloud?
 Die App selbst kommuniziert je nach Kontext sowohl mit der Cloud als auch mit lokalen Geräten. Für Konfigurationsänderungen und Statusüberwachung nutzt sie typischerweise die Cloud-Synchronisation. Die Kernbetriebslogik – insbesondere bei aktivierter lokaler Kommunikationsfunktion – ermöglicht es den Geräten jedoch, autonom ohne Cloud-Abhängigkeit weiterzufunktionieren.
 
 Mit freundlichen Grüßen
