@@ -2,22 +2,22 @@
 
 https://forum.zendure.com/d/23585/9
 
-Die Antwort vom Support auf diese Frage:
+vielen Dank für Ihre Nachricht und Ihr Interesse an den **lokalen Konnektivitätsfunktionen** unseres Systems.
 
-vielen Dank für Ihre Nachricht und Ihr Interesse an den lokalen Konnektivitätsfunktionen unseres Systems.
 Wir möchten gerne klarstellen, dass die lokale Kommunikation zwischen dem Shelly Pro 3EM und Ihrem SolarFlow 2400 AC tatsächlich unterstützt wird und das System nicht zwingend auf die Cloud angewiesen ist. Es scheint hier ein Missverständnis bezüglich der Aktivierung und Funktionsweise dieser Eigenschaft zu geben.
 
-Lokale Kommunikation: Wie sie funktioniert
+## Lokale Kommunikation: Wie sie funktioniert
+
 Szenarien mit einem Gerät
 Wenn Sie eine SolarFlow-Einheit und den Smart Meter im selben Wi-Fi-Netzwerk betreiben, kann das System auch ohne Internetverbindung lokal arbeiten. Es passt die Ausgabe weiterhin basierend auf den Echtzeit-Leistungsmessungen des Zählers an.
 
-Szenarien mit mehreren Geräten
+### Szenarien mit mehreren Geräten
 Bei Setups mit mehreren SolarFlow-Einheiten ist eine lokale Koordination möglich, erfordert jedoch eine einmalige manuelle Aktivierung. Bitte folgen Sie diesen Schritten:
 Öffnen Sie die Zendure App und gehen Sie zu HEMS → Einstellungen → Lab Feature.
 Aktivieren Sie die Option "Multi-to-One Local Communication".
 Sobald dies aktiviert ist, können Ihre drei Einheiten lokal koordinieren, selbst wenn die Internetverbindung getrennt ist.
 
-Wichtige Hinweise zum Lokalmodus
+### Wichtige Hinweise zum Lokalmodus
 Auch wenn die lokale Kommunikation funktioniert, gibt es einige Eigenschaften, die Sie beachten sollten:
 
 Statusanzeige in der App: Im reinen Lokalmodus (Internet getrennt) zeigt die App keine Echtzeit-Statusupdates an, da keine Daten mit der Cloud synchronisiert werden. Dies ist normal und beeinträchtigt nicht die Funktionsfähigkeit des Systems.
