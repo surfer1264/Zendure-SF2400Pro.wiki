@@ -8,7 +8,7 @@ Wir möchten gerne klarstellen, dass die lokale Kommunikation zwischen dem Shell
 
 ## Lokale Kommunikation: Wie sie funktioniert
 
-Szenarien mit einem Gerät
+### Szenarien mit einem Gerät
 Wenn Sie eine SolarFlow-Einheit und den Smart Meter im selben Wi-Fi-Netzwerk betreiben, kann das System auch ohne Internetverbindung lokal arbeiten. Es passt die Ausgabe weiterhin basierend auf den Echtzeit-Leistungsmessungen des Zählers an.
 
 ### Szenarien mit mehreren Geräten
