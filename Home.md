@@ -17,3 +17,8 @@
 (*1), anmeldepflichtig, Zitat Handbuch SF2400Pro: "Der Wechselrichter ist standardmäßig auf 800 W AC-Ausgangsleistung begrenzt. Wenn Sie diesen Wert erhöhen möchten, muss ein zugelassener Elektriker die Installation prüfen und die Einhaltung der geltenden Sicherheitsanforderungen bestätigen. Nach der Prüfung können Sie die Erhöhung auf 2400 W in der Zendure App beantragen."
 
 (*2) Bei Netzausfall schaltet das System innerhalb von 15 ms auf Batteriebetrieb um und versorgt die Last mit bis zu 2400 W max. (Zitat Handbuch aus SF2400Pro)
+
+
+öffentlicher Test: https://www.smartzone.de/zendure-solarflow-2400-pro-im-test-das-laeuft-und-laeuft-und-laeuft/
+
+Effizienz: https://forum.zendure.com/d/24068
