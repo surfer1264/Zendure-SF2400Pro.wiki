@@ -91,7 +91,7 @@ class Api:
 
 ```
             case "J":
-                model = "AB3000L"
+                model = "I2400"
                 self.kWh = 2.4
 ```
 
