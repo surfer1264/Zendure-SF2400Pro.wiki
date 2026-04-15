@@ -2,7 +2,7 @@
 
 Ich setze [**Z-HA 1.2.5 als Grundlage**](https://github.com/Zendure/Zendure-HA/releases/tag/1.2.5) für meine Regelengine ein
 
-Die neuen SF2400AC+, SF1600AC+, SF2400Pro sind erst ab Z-HA 1.2.6 integriert. Dies sind alles Pre-Releases
+Die neuen SF2400AC+, SF1600AC+, SF2400Pro sind erst ab Z-HA 1.2.7 integriert. Dies sind aktuell alles Pre-Releases, die nicht offiziell released sind.(Stand 15.4.2026)
 Ontop migriert Z-HA alle Entitäten. Ein Zurück gibts nicht mehr ohne Verlust von Historie.
 
 Daher habe ich die Z-H 1.2.5 angepasst.
