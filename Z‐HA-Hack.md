@@ -85,6 +85,8 @@ class Api:
 
 ## device.py 
 
+Damit der Akku gefunden wird:
+
 - unter `zendure_ha` im Abschnitt `class ZendureBattery(EntityDevice):`
 - die Datei `device.py` anpassen
 - mit folgenden Anpassungen:
