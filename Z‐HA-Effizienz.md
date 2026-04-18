@@ -35,7 +35,7 @@ Wie werden die Schwellwerte benutzt?
 
 Konkret bedeutet das:
 - Bis 400W agiert ein Hub allein
-. Ab 410W wird der zweite Hub aktiviert, jeder Hub liefert dann 205W (bei gleicher Akkukonstellation und gleichem SoC-Level
+. Ab 410W wird der zweite Hub aktiviert, jeder Hub liefert dann 205W (bei gleicher Akkukonstellation und gleichem SoC-Level)
 - Sinkt die Leistung unter 120 W wird nach einer spezifischen Verzögerungslogik ein Hub auf NULL gesetzt.
  
 
