@@ -88,18 +88,11 @@ kann folgende Änderungen vornehmen
 
 Ergänze
 ```
-    DISCHARGE_OPTIMAL_DIVISOR = 3    # Teiler für discharge_optimal 
-    DISCHARGE_START_FACTOR = 2.5     # Faktor für pwr_low Abschaltschwellwert
+    ## Teiler für Effizienten Betrieb (1 niedrig: frühe AUfteilung; 4 hoch: späte Aufteilung)
+    DISCHARGE_OPTIMAL_DIVISOR = 3    # Teiler für discharge_optimal (sinnvolle Werte sind 1..4)
+    ## DISCHARGE_START_FACTOR = 2.5     # Faktor für pwr_low Abschaltschwellwert
+    DISCHARGE_START_FACTOR: float = 5.5 - DISCHARGE_OPTIMAL_DIVISOR  # automatisch gekoppelt 
 ```
-
-**Optional**: Beide Faktoren lassen sich auch koppeln (um Fehlkonfiguration zu vermeiden)
-
-```
-    ## DISCHARGE_START_FACTOR: float = 5.5 - DISCHARGE_OPTIMAL_DIVISOR
-```
-
-
-
 
 
 ## manager.py
@@ -115,7 +108,7 @@ Ersetze Zeile 568 (hier auskommentiert dargestellt)
 
 Ersetze Zeile 118 (hier auskommentiert dargestellt) 
 ```
-                # create the device and mqtt server Ihlefeld
+                # create the device and mqtt server
                 device = init(self.hass, deviceId, prodModel, dev)
                 device.discharge_start = device.discharge_limit // 10
                 # device.discharge_optimal = device.discharge_limit // 4
