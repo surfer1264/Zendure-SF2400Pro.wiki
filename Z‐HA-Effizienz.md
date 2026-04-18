@@ -1,0 +1,84 @@
+# Funktionsweise
+
+Z-HA orchestriert das Zusammenspiel mehrerer Hub mit einer Logik. Herausforderung dabei 
+
+- unterschiedliche Output-Limits (800W bis 2400W)
+- unterschiedliche und vor allem ungleiche Akkukonfigurationen 
+
+# Herausforderung
+
+...ein effizienter Betrieb 
+
+- um so höher die Lasten um so effizienter arbeiten die Hubs
+- es ist zu vermeiden, dass Hubs im niedrigen Lastbereich zusammenarbeiten
+
+# Z-HA
+In Z-HA ist das 
+
+- Zuschalten weiterer Hubs fest in der Logik von `manager-py` verdrahtet
+- Abschalten eines Hubs fest in der Logik von `manager-py` verdrahtet
+
+# Status Quo
+
+Basis für alle Aktionen ist das **DischargeLimit** der Hubs (die maximal eingestellte Ausgangsleistung)
+
+Nehmen wir als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
+
+ZHA definiert zwei Schwellwerte:
+- `device.discharge_optimal = device.discharge_limit // 4` (200W)
+- `device.discharge_start = device.discharge_limit // 10` (80W)
+
+Wie werden die Schwellwerte benutzt?
+- Das Zuschalten eines weiteren Hubs erfolgt beim doppelten `device.discharge_optimal` (400W)
+- Das Abschalten eines Hubs erfolgt nach `discharge_start * 1.5` (120W)
+
+Konkret bedeutet das:
+- Bis 400W agiert ein Hub allein
+. Ab 410W wird der zweite Hub aktiviert, jeder Hub liefert dann 205W (bei gleicher Akkukonstellation und gleichem SoC-Level
+- Sinkt die Leistung unter 120 W wird nach einer spezifischen Verzögerungslogik ein Hub auf NULL gesetzt.
+- Beide Schwellwerte (200W/120W) liegen recht weit auseinander um ein Pendeln zwische Zu-/Abschalten zu vermeiden 
+
+Herausforderung:
+- Das Zuschalten erfolgt zu früh
+- Das Abschalten erfolgt zu spät
+- Die Hubs arbeiten zu lange im ineffizienten Bereich
+
+# Lösung
+
+Nehmen wir als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
+
+ZHA definiert zwei Schwellwerte:
+- `device.discharge_optimal = device.discharge_limit // 2` (400W)
+- `device.discharge_start = device.discharge_limit // 10` (80W)
+
+Wie werden die Schwellwerte benutzt?
+- Das Zuschalten eines weiteren Hubs erfolgt beim doppelten `device.discharge_optimal` (800W)
+- Das Abschalten eines Hubs erfolgt nach `discharge_start * 3.5` (280W)
+
+Konkret bedeutet das:
+- Bis 800W agiert ein Hub allein
+. Bei Anforderung von  810W wird der zweite Hub aktiviert, jeder Hub liefert dann 405W (bei gleicher Akkukonstellation und gleichem SoC-Level
+- Sinkt die Leistung unter 280 W wird nach einer spezifischen Verzögerungslogik ein Hub auf NULL gesetzt.
+- Beide Schwellwerte (400W/280W) liegen recht weit auseinander um ein Pendeln zwischen Zu-/Abschalten zu vermeiden.
+
+Divisor|FACTOR|Abschaltschwellwert|Einschaltschwellwert|Sinnvoll?|
+---|---|---|---|---|
+4|1,5|120 W|400 W|✓|
+3|2,5|200 W|534 W|✓|
+2|3,5|280 W|800 W|✓|
+1|4,5|360 W|1600 W|✓|
+
+# 
+
+
+
+
+
+
+
+- 
+
+
+
+
+
