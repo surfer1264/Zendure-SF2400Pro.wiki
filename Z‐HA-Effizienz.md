@@ -70,6 +70,13 @@ Zuschalt-Konstante|Abschalt-Konstante|Abschaltschwellwert|Einschaltschwellwert|S
 2|3,5|280 W|800 W|✓|
 1|4,5|360 W|1600 W|✓|
 
+# Nutzen
+
+- Hubs werden länger in einem optimalen Lastbereich allein betrieben
+- Zuschaltung weiterer Hubs erfolgt später
+- Abschalt-Schwellwert wird erhöht, das gemeinsame Betreiben von Huns in niedrigen Lastbereichen kann verhindert werden. 
+- Konfigurierbarkeit herstellen über `const.py`
+
 # Anpassung an Z-HA
 
 Wer 
