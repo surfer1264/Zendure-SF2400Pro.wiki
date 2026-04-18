@@ -20,7 +20,7 @@ In Z-HA ist das
 
 # Status Quo
 
-Basis für alle Aktionen ist das **DischargeLimit** der Hubs (die maximal eingestellte Ausgangsleistung)
+Basis für alle Aktionen ist das **discharge_limit** der Hubs (die maximal eingestellte Ausgangsleistung)
 
 Nehmen wir als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
 
