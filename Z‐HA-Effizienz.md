@@ -43,7 +43,7 @@ Herausforderung:
 - Das Abschalten erfolgt zu spät, es kann lange dauern, wenn einer der Hubs um den Abschalt-Schwellwert (hier 120W pendelt)
 - Die Hubs arbeiten zu lange im ineffizienten Bereich
 
-# Lösung
+# Lösungsansatz anhand eines Beispiels
 Wir verändern die relevanten Faktoren der Logik
 
 Nehmen wir wieder als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
@@ -77,7 +77,7 @@ Zuschalt-Konstante|Abschalt-Konstante|Abschaltschwellwert|Einschaltschwellwert|S
 - Abschalt-Schwellwert wird erhöht, das gemeinsame Betreiben von Huns in niedrigen Lastbereichen kann verhindert werden. 
 - Konfigurierbarkeit herstellen über `const.py`
 
-# Anpassung an Z-HA
+# Anpassung an Z-HA, Umsetzung
 
 Wer 
 - den Zuschaltmoment auf der Leistungsskala nach oben verschieben will 
