@@ -63,20 +63,46 @@ Konkret bedeutet das:
 
 Divisor|FACTOR|Abschaltschwellwert|Einschaltschwellwert|Sinnvoll?|
 ---|---|---|---|---|
-4|1,5|120 W|400 W|✓|
+4|1,5|120 W|400 W|DEFAULT|
 3|2,5|200 W|534 W|✓|
 2|3,5|280 W|800 W|✓|
 1|4,5|360 W|1600 W|✓|
 
-# 
+# Anpassung an Z-HA
 
+Wer die Grenzen der Zusammenarbeit und den Abschaltmoment verändern möchte, kann folgende Änderungen vornehmen
 
+## const.py
 
+Ergänze
+```
+    DISCHARGE_OPTIMAL_DIVISOR = 3    # Teiler für discharge_optimal 
+    DISCHARGE_START_FACTOR = 2.5     # Faktor für pwr_low Abschaltschwellwert
+```
 
+## manager.py
 
+Ersetze Zeile 568 (hier auskommentiert dargestellt)
+```
+            # make sure we have devices in optimal working range
+            if len(self.discharge) > 1 and i == 0 and d.state != DeviceState.SOCFULL:
+                ## self.pwr_low = 0 if (delta := d.discharge_start * 1.5 - pwr) <= 0 else self.pwr_low + int(delta)
+                self.pwr_low = 0 if (delta := d.discharge_start * SmartMode.DISCHARGE_START_FACTOR - pwr) <= 0 else self.pwr_low + int(delta)
+                pwr = 0 if self.pwr_low > d.discharge_optimal else pwr
+```
 
+Ersetze Zeile 118 (hier auskommentiert dargestellt) 
+```
+                # create the device and mqtt server Ihlefeld
+                device = init(self.hass, deviceId, prodModel, dev)
+                device.discharge_start = device.discharge_limit // 10
+                # device.discharge_optimal = device.discharge_limit // 4
+                device.discharge_optimal = device.discharge_limit // SmartMode.DISCHARGE_OPTIMAL_DIVISOR
+```
 
-- 
+# Restart HA
+
+Use at your own risk
 
 
 
