@@ -49,12 +49,12 @@ Wir verändern die relevanten Faktoren der Logik
 Nehmen wir wieder als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
 
 ZHA definiert zwei Schwellwerte:
-- `device.discharge_optimal = device.discharge_limit // **2**` **Wir ändern den Teiler von 4 auf 2 => (400W)**
+- `device.discharge_optimal = device.discharge_limit // **2**` **Wir ändern die Zuschaltkonstante von 4 auf 2 => (400W)**
 - `device.discharge_start = device.discharge_limit // 10` (80W) unverändert
 
 Wie werden die Schwellwerte benutzt?
 - Das Zuschalten eines weiteren Hubs erfolgt beim doppelten `device.discharge_optimal` (800W)
-- Das Abschalten eines Hubs erfolgt nach `discharge_start * 3.5` **Wir verändern den Faktor von 1.5 auf 3.5 => (280W)**
+- Das Abschalten eines Hubs erfolgt nach `discharge_start * 3.5` **Wir verändern die Abschaltkonstante von 1.5 auf 3.5 => (280W)**
 
 Konkret bedeutet das:
 - Bis 800W agiert ein Hub allein
@@ -80,6 +80,16 @@ Ergänze
     DISCHARGE_OPTIMAL_DIVISOR = 3    # Teiler für discharge_optimal 
     DISCHARGE_START_FACTOR = 2.5     # Faktor für pwr_low Abschaltschwellwert
 ```
+
+Optional: Beide Faktoren lassen sich auch koppeln (um Fehlkonfiguration zu vermeiden)
+
+```
+    ## DISCHARGE_START_FACTOR: float = 5.5 - DISCHARGE_OPTIMAL_DIVISOR
+```
+
+
+
+
 
 ## manager.py
 
