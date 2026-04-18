@@ -74,7 +74,7 @@ Zuschalt-Konstante|Abschalt-Konstante|Abschaltschwellwert|Einschaltschwellwert|S
 
 - Hubs werden länger in einem optimalen Lastbereich allein betrieben
 - Zuschaltung weiterer Hubs erfolgt später
-- Abschalt-Schwellwert wird erhöht, das gemeinsame Betreiben von Huns in niedrigen Lastbereichen kann verhindert werden. 
+- Abschalt-Schwellwert wird erhöht, das gemeinsame Betreiben von Hubs in niedrigen Lastbereichen kann verhindert werden. 
 - Konfigurierbarkeit herstellen über `const.py`
 
 # Anpassung an Z-HA, Umsetzung
