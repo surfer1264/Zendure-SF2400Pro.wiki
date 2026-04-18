@@ -39,21 +39,22 @@ Konkret bedeutet das:
 - Beide Schwellwerte (200W/120W) liegen recht weit auseinander um ein Pendeln zwische Zu-/Abschalten zu vermeiden 
 
 Herausforderung:
-- Das Zuschalten erfolgt zu früh
-- Das Abschalten erfolgt zu spät
+- Das Zuschalten erfolgt zu früh, zwei Hubs arbeiten bereits in der Range ab 200W
+- Das Abschalten erfolgt zu spät, es kann lange dauern, wenn einer der Hubs um den Abschalt-Schwellwert (hier 120W pendelt)
 - Die Hubs arbeiten zu lange im ineffizienten Bereich
 
 # Lösung
+Wir verändern die relevanten Faktoren der Logik
 
-Nehmen wir als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
+Nehmen wir wieder als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
 
 ZHA definiert zwei Schwellwerte:
-- `device.discharge_optimal = device.discharge_limit // 2` (400W)
-- `device.discharge_start = device.discharge_limit // 10` (80W)
+- `device.discharge_optimal = device.discharge_limit // **2**` **Wir ändern den Teiler von 4 auf 2 => (400W)**
+- `device.discharge_start = device.discharge_limit // 10` (80W) unverändert
 
 Wie werden die Schwellwerte benutzt?
 - Das Zuschalten eines weiteren Hubs erfolgt beim doppelten `device.discharge_optimal` (800W)
-- Das Abschalten eines Hubs erfolgt nach `discharge_start * 3.5` (280W)
+- Das Abschalten eines Hubs erfolgt nach `discharge_start * 3.5` **Wir verändern den Faktor von 1.5 auf 3.5 => (280W)**
 
 Konkret bedeutet das:
 - Bis 800W agiert ein Hub allein
@@ -61,7 +62,7 @@ Konkret bedeutet das:
 - Sinkt die Leistung unter 280 W wird nach einer spezifischen Verzögerungslogik ein Hub auf NULL gesetzt.
 - Beide Schwellwerte (400W/280W) liegen recht weit auseinander um ein Pendeln zwischen Zu-/Abschalten zu vermeiden.
 
-Divisor|FACTOR|Abschaltschwellwert|Einschaltschwellwert|Sinnvoll?|
+Zuschalt-Konstante|Abschalt-Konstante|Abschaltschwellwert|Einschaltschwellwert|Sinnvoll?|
 ---|---|---|---|---|
 4|1,5|120 W|400 W|DEFAULT|
 3|2,5|200 W|534 W|✓|
