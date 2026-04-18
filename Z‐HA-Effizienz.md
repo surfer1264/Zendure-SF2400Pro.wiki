@@ -88,7 +88,7 @@ kann folgende Änderungen vornehmen
 
 Ergänze
 ```
-    ## Teiler für Effizienten Betrieb (1 niedrig: frühe AUfteilung; 4 hoch: späte Aufteilung)
+    ## Teiler für Effizienten Betrieb (4 niedrig: frühe Aufteilung; 1 hoch: sehr späte Aufteilung)
     DISCHARGE_OPTIMAL_DIVISOR = 3    # Teiler für discharge_optimal (sinnvolle Werte sind 1..4)
     ## DISCHARGE_START_FACTOR = 2.5     # Faktor für pwr_low Abschaltschwellwert
     DISCHARGE_START_FACTOR: float = 5.5 - DISCHARGE_OPTIMAL_DIVISOR  # automatisch gekoppelt 
