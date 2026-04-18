@@ -71,7 +71,10 @@ Zuschalt-Konstante|Abschalt-Konstante|Abschaltschwellwert|Einschaltschwellwert|S
 
 # Anpassung an Z-HA
 
-Wer die Grenzen der Zusammenarbeit und den Abschaltmoment verändern möchte, kann folgende Änderungen vornehmen
+Wer 
+- den Zuschaltmoment auf der Leistungsskala nach oben verschieben will 
+- den Abschaltmoment beschleunigen will 
+kann folgende Änderungen vornehmen
 
 ## const.py
 
