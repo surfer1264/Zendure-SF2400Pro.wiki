@@ -45,11 +45,10 @@ Herausforderung:
 - Die Hubs arbeiten zu lange im ineffizienten Bereich
 
 # Lösungsansatz anhand eines Beispiels
-Wir verändern die relevanten Faktoren der Logik
+Wir verändern die relevanten Faktoren der Logik.
 
 Nehmen wir wieder als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
 
-ZHA definiert zwei Schwellwerte:
 - `device.discharge_optimal = device.discharge_limit // 2` **Wir ändern die Zuschaltkonstante von 4 auf 2 => (Schwellwert verdoppelt auf 400W)**
 - `device.discharge_start = device.discharge_limit // 10` (80W) unverändert
 
