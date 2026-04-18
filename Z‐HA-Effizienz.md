@@ -84,7 +84,7 @@ Ergänze
     DISCHARGE_START_FACTOR = 2.5     # Faktor für pwr_low Abschaltschwellwert
 ```
 
-Optional: Beide Faktoren lassen sich auch koppeln (um Fehlkonfiguration zu vermeiden)
+**Optional**: Beide Faktoren lassen sich auch koppeln (um Fehlkonfiguration zu vermeiden)
 
 ```
     ## DISCHARGE_START_FACTOR: float = 5.5 - DISCHARGE_OPTIMAL_DIVISOR
