@@ -36,7 +36,7 @@ Konkret bedeutet das:
 - Bis 400W agiert ein Hub allein
 . Ab 410W wird der zweite Hub aktiviert, jeder Hub liefert dann 205W (bei gleicher Akkukonstellation und gleichem SoC-Level
 - Sinkt die Leistung unter 120 W wird nach einer spezifischen Verzögerungslogik ein Hub auf NULL gesetzt.
-- Beide Schwellwerte (200W/120W) liegen recht weit auseinander um ein Pendeln zwische Zu-/Abschalten zu vermeiden 
+ 
 
 Herausforderung:
 - Das Zuschalten erfolgt zu früh, zwei Hubs arbeiten bereits in der Range ab 200W
@@ -60,7 +60,6 @@ Konkret bedeutet das:
 - Bis 800W agiert ein Hub allein
 . Bei Anforderung von  810W wird der zweite Hub aktiviert, jeder Hub liefert dann 405W (bei gleicher Akkukonstellation und gleichem SoC-Level
 - Sinkt die Leistung unter 280 W wird nach einer spezifischen Verzögerungslogik ein Hub auf NULL gesetzt.
-- Beide Schwellwerte (400W/280W) liegen recht weit auseinander um ein Pendeln zwischen Zu-/Abschalten zu vermeiden.
 
 Zuschalt-Konstante|Abschalt-Konstante|Abschaltschwellwert|Einschaltschwellwert|Sinnvoll?|
 ---|---|---|---|---|
