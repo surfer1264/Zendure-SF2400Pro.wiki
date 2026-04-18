@@ -61,6 +61,8 @@ Konkret bedeutet das:
 . Bei Anforderung von  810W wird der zweite Hub aktiviert, jeder Hub liefert dann 405W (bei gleicher Akkukonstellation und gleichem SoC-Level
 - Sinkt die Leistung unter 280 W wird nach einer spezifischen Verzögerungslogik ein Hub auf NULL gesetzt.
 
+Für verschiedene Konstellationen der Faktoren ergeben sich folgende Schwellwerte ( hier basierend auf einer Ausgangsleistung von 800 W):
+
 Zuschalt-Konstante|Abschalt-Konstante|Abschaltschwellwert|Einschaltschwellwert|Sinnvoll?|
 ---|---|---|---|---|
 4|1,5|120 W|400 W|DEFAULT|
