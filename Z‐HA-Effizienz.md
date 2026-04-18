@@ -10,6 +10,7 @@ Z-HA orchestriert das Zusammenspiel mehrerer Hub mit einer Logik. Herausforderun
 ...ein effizienter Betrieb 
 
 - um so höher die Lasten um so effizienter arbeiten die Hubs
+- ein Hub mit 400 W ist effizienter als zwei mit 200 W
 - es ist zu vermeiden, dass Hubs im niedrigen Lastbereich zusammenarbeiten
 
 # Z-HA
