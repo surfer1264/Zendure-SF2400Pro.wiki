@@ -15,8 +15,8 @@ Z-HA orchestriert das Zusammenspiel mehrerer Hub mit einer Logik. Herausforderun
 # Z-HA
 In Z-HA ist das 
 
-- Zuschalten weiterer Hubs fest in der Logik von `manager-py` verdrahtet
-- Abschalten eines Hubs fest in der Logik von `manager-py` verdrahtet
+- Zuschalten weiterer Hubs fest in der Logik von `manager.py` fest verdrahtet
+- Abschalten eines Hubs fest in der Logik von `manager.py` fest verdrahtet
 
 # Status Quo
 
