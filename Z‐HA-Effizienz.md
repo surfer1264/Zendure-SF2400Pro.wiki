@@ -49,12 +49,12 @@ Wir verändern die relevanten Faktoren der Logik
 Nehmen wir wieder als Beispiel: 2 Hubs mit 800W (discharge_limit) Ausgangsleistung.
 
 ZHA definiert zwei Schwellwerte:
-- `device.discharge_optimal = device.discharge_limit // 2` **Wir ändern die Zuschaltkonstante von 4 auf 2 => (400W)**
+- `device.discharge_optimal = device.discharge_limit // 2` **Wir ändern die Zuschaltkonstante von 4 auf 2 => (Schwellwert verdoppelt auf 400W)**
 - `device.discharge_start = device.discharge_limit // 10` (80W) unverändert
 
 Wie werden die Schwellwerte benutzt?
 - Das Zuschalten eines weiteren Hubs erfolgt beim doppelten `device.discharge_optimal` (800W)
-- Das Abschalten eines Hubs erfolgt nach `discharge_start * 3.5` **Wir verändern die Abschaltkonstante von 1.5 auf 3.5 => (280W)**
+- Das Abschalten eines Hubs erfolgt nach `discharge_start * 3.5` **Wir verändern die Abschaltkonstante von 1.5 auf 3.5 => (280W)  es wird früher abgeschaltet**
 
 Konkret bedeutet das:
 - Bis 800W agiert ein Hub allein
