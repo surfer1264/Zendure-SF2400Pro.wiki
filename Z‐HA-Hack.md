@@ -52,9 +52,10 @@ from .devices.solarflow800 import SolarFlow800
 from .devices.solarflow800Plus import SolarFlow800Plus
 from .devices.solarflow800Pro import SolarFlow800Pro
 from .devices.solarflow2400ac import SolarFlow2400AC
-from .devices.solarflow2400pro import SolarFlow2400Pro
 from .devices.superbasev4600 import SuperBaseV4600
 from .devices.superbasev6400 import SuperBaseV6400
+from .devices.solarflow2400pro import SolarFlow2400Pro
+
 ```
 
 2️⃣ 
