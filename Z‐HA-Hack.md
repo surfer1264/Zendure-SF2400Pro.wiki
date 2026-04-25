@@ -58,7 +58,9 @@ from .devices.superbasev6400 import SuperBaseV6400
 ```
 
 2️⃣ 
-die Zeile `        "solarflow 2400 pro": SolarFlow2400Pro, ` einfügen in den darauf folgenden Block:
+die Zeile 
+
+`        "solarflow 2400 pro": SolarFlow2400Pro, ` einfügen in den darauf folgenden Block:
 
 **Ausschnitt**
 ```
