@@ -7,7 +7,7 @@ Ontop migriert Z-HA alle Entitäten. Ein Zurück gibts nicht mehr ohne Verlust v
 
 Daher habe ich die Z-H 1.2.5 angepasst.
 
-Das Vorgehen sollte für alle drei Geräte funktionieren. Dargestellt wird es hier für den SF2400Pro
+Das Vorgehen sollte für alle drei Geräte funktionieren. Dargestellt wird es hier für den SF2400Pro und getestet. Für die anderen beiden Hubs muss das analog nachgezogen werden. (Oder schaut in die aktuellen Pre Versionen).
 
 ## Debuglog
 
