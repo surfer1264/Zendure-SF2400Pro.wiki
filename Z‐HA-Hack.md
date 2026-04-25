@@ -37,6 +37,7 @@ Es fehlen die Informationen zur Geräteintialisierung
 - mit folgenden Anpassungen:
 
 1️⃣ die folgende Zeile einfügen in den darauffolgenden Block 
+
 `from .devices.solarflow2400pro import SolarFlow2400Pro`
 
 **Ausschnitt**
