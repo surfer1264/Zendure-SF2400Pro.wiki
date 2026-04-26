@@ -101,6 +101,9 @@ Damit der Akku gefunden wird:
             case "J":
                 model = "I2400"
                 self.kWh = 2.4
+            case "G":
+                model = "AB3000L"
+                kWh = 2.88
 ```
 
 
