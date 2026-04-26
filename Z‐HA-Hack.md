@@ -54,6 +54,7 @@ from .devices.solarflow800Pro import SolarFlow800Pro
 from .devices.solarflow2400ac import SolarFlow2400AC
 from .devices.superbasev4600 import SuperBaseV4600
 from .devices.superbasev6400 import SuperBaseV6400
+
 from .devices.solarflow2400pro import SolarFlow2400Pro
 
 ```
@@ -84,6 +85,7 @@ class Api:
         "solarflow 2400 ac": SolarFlow2400AC,
         "superbase v6400": SuperBaseV6400,
         "superbase v4600": SuperBaseV4600,
+
         "solarflow 2400 pro": SolarFlow2400Pro,
 ```
 
