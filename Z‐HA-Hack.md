@@ -2,7 +2,7 @@
 
 Ich setze [**Z-HA 1.2.5 als Grundlage**](https://github.com/Zendure/Zendure-HA/releases/tag/1.2.5) für meine Regelengine ein
 
-Die neuen SF2400AC+, SF1600AC+, SF2400Pro sind erst ab Z-HA 1.3.x integriert. (Stand 01.5.2026)
+Die neuen SF2400AC+, SF1600AC+, SF2400Pro sind erst ab Z-HA 1.3.x integriert (Stand 01.5.2026).
 Ontop migriert Z-HA alle Entitäten (1.3.x). Die Akku-Entitäten erhalten alle neue Namen. Automationen und Konfigurationen werden migriert. NodeRed wird nicht migriert. Es ist also auch mit Nacharbeiten zu rechnen, wenn man auf 1.3.x wechselt. Ein Zurück gibts nicht mehr ohne Verlust von Historie für einige der Sensoren.
 
 Ich die Z-H 1.2.5 angepasst, um die neue Generation von Hubs (SF2400AC+, SF1600AC+, SF2400Pro) zu unterstützen.
