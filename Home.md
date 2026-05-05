@@ -24,3 +24,5 @@
 öffentlicher Test: https://www.heise.de/bestenlisten/testbericht/zendure-solarflow-2400-pro-im-test-speicher-fuer-bkw-mit-lokaler-ansteuerung/j46rq9m#id-8-fazit
 
 Effizienz: https://forum.zendure.com/d/24068
+
+Stecker: M25-VL-3P male
