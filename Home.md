@@ -28,5 +28,5 @@ Effizienz: https://forum.zendure.com/d/24068
 Stecker: M25-VL-3P male
 
 Der 2400Pro ist kompatibel mit den alten Akkus, siehe: 
-https://forum.zendure.com/d/23589
-https://forum.zendure.com/d/25672
+- https://forum.zendure.com/d/23589
+- https://forum.zendure.com/d/25672
