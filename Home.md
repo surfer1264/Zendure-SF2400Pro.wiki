@@ -7,7 +7,7 @@
 - Erscheinungsjahr: 2026
 - integrierter Akku: Ja 2,4kwh
 - Akkutyp : [AB3000L](https://www.zendure.de/products/zendure-batterie-ab3000l)
-  - die 1000er und 2000er Serie ist funktional kompatibel, wird von Zendure aber nicht empfohlen (aber eher aus statischen Gründen)
+  - die 1000er und 2000er Serie ist funktional kompatibel, wird von Zendure aber nicht empfohlen (aber eher aus statischen Gründen), Es gibt Tests die die elektrische Kompatibilität nachweisen
 - Zusatzakkus: 5 
 - AC Ausgang 800 W (Standard) / 2400W (*1)
 - Anzahl PV-Eingänge: 4 MPPT
@@ -26,3 +26,10 @@
 Effizienz: https://forum.zendure.com/d/24068
 
 Stecker: M25-VL-3P male
+
+Der 2400 Pro kann mit den alten Akkus. …gabs schon Tests zu hier im Forum siehe
+https://forum.zendure.com/d/23589
+
+Technisch gar kein Problem.
+
+https://forum.zendure.com/d/25672
