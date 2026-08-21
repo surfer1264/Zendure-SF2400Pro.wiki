@@ -28,7 +28,7 @@ Es fehlen die Informationen zur Geräteintialisierung
 
 - unter `zendure_ha/devices`
 - die Datei `solarflow2400pro.py` anlegen
-- mit folgendem Code: [solarflow2400pro.py](https://github.com/surfer1264/Zendure-SF2400Pro/blob/main/ZHA125_Hack/solarflow2400pro.py)
+
 
 ## api.py
 
